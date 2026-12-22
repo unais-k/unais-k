@@ -4,9 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=600&lines=Full+Stack+AI+Engineer;Web%2C+mobile+and+backend;MERN+%7C+TypeScript+%7C+Next.js+%7C+Go;Based+in+Abu+Dhabi%2C+UAE" alt="Full Stack AI Engineer. Web, mobile and backend. Based in Abu Dhabi, UAE." />
 
-<img src="https://komarev.com/ghpvc/?username=unais-k&label=Profile%20views&color=7C3AED&style=for-the-badge" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/unais-k?style=for-the-badge&color=06B6D4&label=Followers" alt="GitHub followers" />
-
 </div>
 
 ## 💫 About me
@@ -30,37 +27,68 @@
 
 **Languages**
 
+<p>
 <img src="https://skillicons.dev/icons?i=ts,js,go,dart,php,cs,java,html,css" alt="TypeScript, JavaScript, Go, Dart, PHP, C#, Java, HTML, CSS" />
+</p>
 
-**Frontend and mobile**
+**Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,materialui,bootstrap,jquery,flutter" alt="React, Next.js, Redux, Tailwind CSS, MUI, Bootstrap, jQuery, Flutter" />
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,materialui,bootstrap,jquery" alt="React, Next.js, Redux, Tailwind CSS, MUI, Bootstrap, jQuery" />
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/React%20Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="React Query" />
+<img src="https://img.shields.io/badge/React%20Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router" />
+<img src="https://img.shields.io/badge/React%20Hook%20Form-EC5990?style=for-the-badge&logo=reacthookform&logoColor=white" alt="React Hook Form" />
+<img src="https://img.shields.io/badge/Chakra%20UI-319795?style=for-the-badge&logo=chakraui&logoColor=white" alt="Chakra UI" />
+<img src="https://img.shields.io/badge/DaisyUI-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white" alt="DaisyUI" />
+<img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js" />
+</p>
+
+**App development**
+
+<p>
+<img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" />
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store" />
+<img src="https://img.shields.io/badge/Google%20Play%20Console-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play Console" />
+</p>
 
 **Backend and data**
 
+<p>
 <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,mysql,firebase" alt="Node.js, Express, NestJS, MongoDB, MySQL, Firebase" />
+</p>
 
-**Cloud and tools**
+<p>
+<img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.io" />
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=aws,nginx,git,github,figma" alt="AWS, Nginx, Git, GitHub, Figma" />
+**Cloud, servers and tools**
 
-Also: Socket.io · JWT · React Query · React Router · React Hook Form · Chakra UI · DaisyUI · Chart.js · Render · Canva
+<p>
+<img src="https://skillicons.dev/icons?i=aws,cloudflare,nginx,postman,git,github,figma" alt="AWS, Cloudflare, Nginx, Postman, Git, GitHub, Figma" />
+</p>
 
-## 🚀 Featured projects
-
-| Project | Built with |
-| --- | --- |
-| [Club Management Multi-Tenant SaaS](https://github.com/unais-k/Club-Management-Multi-Tenant-SaaS) | TypeScript |
-| [Microservice Server](https://github.com/unais-k/Microservice-server) | TypeScript |
-| [Delivery App](https://github.com/unais-k/delivery-app) | TypeScript |
-| [ChromaBlend](https://github.com/unais-k/ChromaBlend) | TypeScript |
+<p>
+<img src="https://img.shields.io/badge/IIS-0078D4?style=for-the-badge" alt="IIS" />
+<img src="https://img.shields.io/badge/Termius-000000?style=for-the-badge&logo=termius&logoColor=white" alt="Termius" />
+<img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge" alt="Canva" />
+</p>
 
 ## 📊 GitHub stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=unais-k&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=true" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=unais-k&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" alt="Most used languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=unais-k&theme=tokyonight" alt="Contributions over the last year" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=unais-k&theme=tokyonight" alt="Stars, commits, pull requests and issues" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=unais-k&theme=tokyonight" alt="Top languages by commit" />
 
 <img src="https://streak-stats.demolab.com/?user=unais-k&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 

@@ -1,21 +1,71 @@
-# 💫 About Me:
-🔭 I’m currently working on a project management web application<br>👯 I’m looking to collaborate on Full Stack development projects<br>💬 Ask me about MERN Stack development<br>⚡ Fun fact - I am Batman
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:06B6D4&height=200&section=header&text=Unais%20Kattungal&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20AI%20Engineer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Unais Kattungal, Full Stack AI Engineer" />
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/unais_008) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/unais-k) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@unaissafa008) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/19318137) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/Unais0081) 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=600&lines=Full+Stack+AI+Engineer;Web%2C+mobile+and+backend;MERN+%7C+TypeScript+%7C+Next.js+%7C+Go;Based+in+Abu+Dhabi%2C+UAE" alt="Full Stack AI Engineer. Web, mobile and backend. Based in Abu Dhabi, UAE." />
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=unais-k&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=unais-k&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=unais-k&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<img src="https://komarev.com/ghpvc/?username=unais-k&label=Profile%20views&color=7C3AED&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/unais-k?style=for-the-badge&color=06B6D4&label=Followers" alt="GitHub followers" />
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=unais-k&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
----
-[![](https://visitcount.itsvg.in/api?id=unais-k&icon=0&color=0)](https://visitcount.itsvg.in)
+## 💫 About me
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- 💼 Full Stack AI Engineer at **MVP**, Abu Dhabi
+- 🧩 I work across web, mobile and backend
+- 👯 Open to collaborating on full stack projects
+- 💬 Ask me about the MERN stack
+- 🌍 Portfolio: [unais-k.onrender.com](https://unais-k.onrender.com)
+- ⚡ Fun fact: I am Batman 🦇
+
+## 🌐 Find me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://linkedin.com/in/unais-k)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@unaissafa008)
+[![Stack Overflow](https://img.shields.io/badge/Stack%20Overflow-FE7A16?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/19318137)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/Unais0081)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/unais_008)
+
+## 💻 Tech stack
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=ts,js,go,dart,php,cs,java,html,css" alt="TypeScript, JavaScript, Go, Dart, PHP, C#, Java, HTML, CSS" />
+
+**Frontend and mobile**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,materialui,bootstrap,jquery,flutter" alt="React, Next.js, Redux, Tailwind CSS, MUI, Bootstrap, jQuery, Flutter" />
+
+**Backend and data**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,mysql,firebase" alt="Node.js, Express, NestJS, MongoDB, MySQL, Firebase" />
+
+**Cloud and tools**
+
+<img src="https://skillicons.dev/icons?i=aws,nginx,git,github,figma" alt="AWS, Nginx, Git, GitHub, Figma" />
+
+Also: Socket.io · JWT · React Query · React Router · React Hook Form · Chakra UI · DaisyUI · Chart.js · Render · Canva
+
+## 🚀 Featured projects
+
+| Project | Built with |
+| --- | --- |
+| [Club Management Multi-Tenant SaaS](https://github.com/unais-k/Club-Management-Multi-Tenant-SaaS) | TypeScript |
+| [Microservice Server](https://github.com/unais-k/Microservice-server) | TypeScript |
+| [Delivery App](https://github.com/unais-k/delivery-app) | TypeScript |
+| [ChromaBlend](https://github.com/unais-k/ChromaBlend) | TypeScript |
+
+## 📊 GitHub stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=unais-k&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=true" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=unais-k&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com/?user=unais-k&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+<p align="right"><sub>Also at <a href="https://github.com/unais-mvp">@unais-mvp</a></sub></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:7C3AED&height=110&section=footer" width="100%" alt="" />

@@ -11,7 +11,6 @@
 - 💼 Full Stack AI Engineer at **MVP**, Abu Dhabi
 - 🧩 I work across web, mobile and backend
 - 👯 Open to collaborating on full stack projects
-- 💬 Ask me about the MERN stack
 - 🌍 Portfolio: [unais-k.onrender.com](https://unais-k.onrender.com)
 - ⚡ Fun fact: I am Batman 🦇
 
